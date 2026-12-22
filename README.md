@@ -20,10 +20,10 @@
 - [**ION International Technical Meeting (ITM) + PTTI**](https://www.ion.org/itm/) – 25–28 January 2027, Anaheim, USA
 - [**IEEE/ION PLANS**](https://www.ion.org/plans/) – 12–15 April 2027, Portland, USA
 - [**SIG: Symposium on Engineering Geodesy**](https://sig2024.en.hgd1952.hr/), Croatian Geodetic Society (last edition SIG2024)
-- [**International Conference on Oil, Gas, and Petroleum Engineering, IOGP 2024**](https://magnusconferences.info/oil-gas)
+- **International Conference on Oil, Gas, and Petroleum Engineering, IOGP 2024**
 
 ### Conferences held every few years
-- [**IUGG General Assembly**](https://iugg2027korea.org/) – 16–22 July 2027, Incheon, Republic of Korea
+- **IUGG General Assembly** – 16–22 July 2027, Incheon, Republic of Korea
 - [**Gravity, Geoid and Height Systems (GGHS)**](https://geodesy.science/event/gravity-geoid-and-height-systems-symposium-gghs2026/) – last edition GGHS2026
 - [**International Colloquium on Scientific and Fundamental Aspects of GNSS**, European Space Agency (ESA)](https://atpi.eventsair.com/10th-gnss-science-colloquium/) – 10th edition 2026
 
